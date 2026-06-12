@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Find out your aura color in 30 seconds. Take the free aura scan and get your personalized energy reading.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="What's Your Aura? — 30-Second Aura Reading">
+<meta property="og:description" content="Take the free 30-second aura scan and discover your dominant energy color.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<title>What's Your Aura? — 30-Second Aura Reading</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<!-- AdBlueMedia Content Locker -->
+<script type="text/javascript">
+    var AKysa_NkR_uoWXpc={"it":4611968,"key":"68020"};
+</script>
+<script src="https://d1g1lhd4vferpn.cloudfront.net/cecee9a.js"></script>
+<style>
+  :root{
+    --void:#0B0A14;
+    --panel:#171426;
+    --panel-2:#221E38;
+    --line:rgba(244,241,250,0.08);
+    --ink:#F4F1FA;
+    --muted:#9089AD;
+
+    --violet:#9D7CF2;
+    --teal:#5FE0C0;
+    --gold:#F2C078;
+    --rose:#F27CA3;
+
+    --glow: var(--violet);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--void);
+    color:var(--ink);
+    font-family:'Inter',sans-serif;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+    background-image:
+      radial-gradient(circle at 15% 20%, rgba(157,124,242,0.10), transparent 40%),
+      radial-gradient(circle at 85% 70%, rgba(95,224,192,0.08), transparent 40%);
+  }
+  .display{font-family:'Cinzel',serif; text-transform:uppercase; letter-spacing:0.04em; line-height:1.05;}
+  .mono{font-family:'Space Mono',monospace;}
+  a{color:inherit; text-decoration:none;}
+  img,svg{display:block;}
+  ::selection{background:var(--violet); color:var(--void);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--violet); outline-offset:3px;}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important;}
+  }
+
+  .wrap{max-width:1180px; margin:0 auto; padding:0 24px;}
+
+  /* ===== NAV ===== */
+  .nav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(11,10,20,0.78);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex; align-items:center; justify-content:space-between; padding:18px 24px; max-width:1180px; margin:0 auto;}
+  .logo{font-family:'Cinzel',serif; font-size:21px; letter-spacing:0.16em; text-transform:uppercase; display:flex; align-items:center; gap:10px;}
+  .logo-orb{
+    width:18px; height:18px; border-radius:50%;
+    background:conic-gradient(var(--violet), var(--teal), var(--gold), var(--rose), var(--violet));
+    box-shadow:0 0 14px rgba(157,124,242,0.7);
+  }
+  .nav-cta{
+    font-family:'Inter',sans-serif; font-weight:700; font-size:13px; letter-spacing:0.08em; text-transform:uppercase;
+    padding:11px 22px; background:linear-gradient(135deg, var(--violet), var(--rose)); color:var(--void); border-radius:999px;
+    transition:transform 0.15s ease, filter 0.2s ease;
+    border:none; cursor:pointer;
+  }
+  .nav-cta:hover{filter:brightness(1.12); transform:translateY(-1px);}
+
+  /* ===== HERO ===== */
+  .hero{
+    padding:64px 0 90px;
+    display:grid; grid-template-columns:1.05fr 0.95fr; gap:60px; align-items:center;
+  }
+  .eyebrow{
+    font-family:'Space Mono',monospace; font-size:12px; letter-spacing:0.25em; text-transform:uppercase;
+    color:var(--violet); margin-bottom:18px; display:flex; align-items:center; gap:10px;
+  }
+  .eyebrow::before{content:''; width:24px; height:1px; background:var(--violet); display:inline-block;}
+  .hero h1{
+    font-size:clamp(38px, 6vw, 72px);
+    margin-bottom:22px;
+  }
+  .hero h1 .grad{
+    background:linear-gradient(135deg, var(--violet), var(--rose), var(--gold));
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .hero p{
+    font-size:18px; color:var(--muted); max-width:480px; line-height:1.65; margin-bottom:34px;
+  }
+  .btn-primary{
+    display:inline-flex; align-items:center; gap:12px;
+    font-weight:800; font-size:15px; letter-spacing:0.06em; text-transform:uppercase;
+    background:linear-gradient(135deg, var(--violet), var(--rose)); color:#1A1326; padding:18px 34px; border-radius:999px;
+    border:none; cursor:pointer; transition:transform 0.15s ease, filter 0.2s ease, box-shadow 0.2s ease;
+    box-shadow:0 0 0 0 rgba(157,124,242,0.5);
+  }
+  .btn-primary:hover{filter:brightness(1.1); transform:translateY(-2px); box-shadow:0 8px 28px -8px rgba(157,124,242,0.7);}
+  .btn-primary svg{transition:transform 0.2s ease;}
+  .btn-primary:hover svg{transform:translateX(4px);}
+  .hero-meta{margin-top:22px; font-size:13px; color:var(--muted); letter-spacing:0.04em;}
+  .hero-meta strong{color:var(--ink);}
+
+  /* ===== AURA ORB SIGNATURE ===== */
+  .orb-wrap{display:flex; justify-content:center; position:relative;}
+  .orb-stage{
+    width:320px; height:320px; position:relative;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .orb-ring{
+    position:absolute; inset:0; border-radius:50%;
+    border:1px solid var(--line);
+  }
+  .orb-ring.r2{inset:34px; animation:spin 40s linear infinite;}
+  .orb-ring.r3{inset:68px; animation:spin 60s linear infinite reverse;}
+  @keyframes spin{from{transform:rotate(0deg);} to{transform:rotate(360deg);}}
+  .orb-ring.r2::before, .orb-ring.r3::before{
+    content:''; position:absolute; width:6px; height:6px; border-radius:50%;
+    background:var(--gold); top:-3px; left:50%; box-shadow:0 0 10px var(--gold);
+  }
+  .orb-ring.r3::before{background:var(--teal); box-shadow:0 0 10px var(--teal);}
+
+  .orb-core{
+    width:160px; height:160px; border-radius:50%;
+    background:conic-gradient(var(--violet), var(--teal), var(--gold), var(--rose), var(--violet));
+    filter:blur(0px);
+    animation:orbshift 6s ease-in-out infinite, orbspin 16s linear infinite;
+    box-shadow:0 0 80px 10px rgba(157,124,242,0.45);
+    position:relative;
+  }
+  .orb-core::after{
+    content:''; position:absolute; inset:18px; border-radius:50%;
+    background:var(--void); filter:blur(10px); opacity:0.55;
+  }
+  @keyframes orbspin{from{transform:rotate(0deg);} to{transform:rotate(360deg);}}
+  @keyframes orbshift{
+    0%, 100%{box-shadow:0 0 80px 10px rgba(157,124,242,0.45);}
+    25%{box-shadow:0 0 80px 14px rgba(95,224,192,0.45);}
+    50%{box-shadow:0 0 80px 14px rgba(242,192,120,0.45);}
+    75%{box-shadow:0 0 80px 14px rgba(242,124,163,0.45);}
+  }
+  .orb-readout{
+    position:absolute; top:0; left:0; right:0;
+    font-size:11px; letter-spacing:0.2em; color:var(--violet); text-transform:uppercase;
+    display:flex; justify-content:space-between;
+  }
+  .orb-readout .blink{animation:blink 1.2s steps(1) infinite;}
+  @keyframes blink{50%{opacity:0;}}
+  .orb-tags{position:absolute; inset:0; pointer-events:none;}
+  .orb-tag{
+    position:absolute; font-size:11px; letter-spacing:0.08em; text-transform:uppercase;
+    background:rgba(11,10,20,0.7); border:1px solid var(--violet); color:var(--ink);
+    padding:4px 10px; border-radius:999px; opacity:0;
+    animation:tagpop 6s ease-in-out infinite;
+  }
+  .orb-tag.t1{top:6%; left:-8%; animation-delay:0.2s;}
+  .orb-tag.t2{top:30%; right:-14%; animation-delay:1.6s;}
+  .orb-tag.t3{bottom:18%; left:-16%; animation-delay:3s;}
+  .orb-tag.t4{bottom:0; right:-6%; animation-delay:4.4s;}
+  @keyframes tagpop{
+    0%, 100%{opacity:0; transform:translateY(6px);}
+    8%, 18%{opacity:1; transform:translateY(0);}
+    24%{opacity:0;}
+  }
+  .orb-result{
+    position:absolute; bottom:-58px; left:0; right:0; text-align:center;
+  }
+  .orb-result .label{font-size:10px; letter-spacing:0.2em; color:var(--muted); text-transform:uppercase; margin-bottom:6px;}
+  .orb-result .aura-name{font-family:'Cinzel',serif; font-size:24px; text-transform:uppercase; letter-spacing:0.06em;
+    background:linear-gradient(135deg, var(--violet), var(--rose), var(--gold)); -webkit-background-clip:text; background-clip:text; color:transparent;}
+
+  /* ===== MARQUEE ===== */
+  .marquee-section{border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:18px 0; overflow:hidden; background:var(--panel); margin-top:80px;}
+  .marquee{display:flex; gap:48px; white-space:nowrap; animation:marquee 30s linear infinite;}
+  .marquee span{
+    font-family:'Cinzel',serif; font-size:14px; letter-spacing:0.2em; text-transform:uppercase; color:var(--muted);
+    display:flex; align-items:center; gap:14px;
+  }
+  .marquee span::after{content:'✦'; color:var(--violet); font-size:11px;}
+  @keyframes marquee{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+  }
+
+  /* ===== SECTIONS ===== */
+  .section{padding:100px 0;}
+  .section-head{max-width:620px; margin:0 0 56px;}
+  .section-head .eyebrow{margin-bottom:14px;}
+  .section-head h2{font-size:clamp(30px, 4.5vw, 48px); margin-bottom:14px;}
+  .section-head p{color:var(--muted); font-size:16px; line-height:1.6;}
+
+  .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:28px;}
+  .step{
+    background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:32px 28px;
+    transition:border-color 0.2s ease, transform 0.2s ease;
+  }
+  .step:hover{border-color:var(--violet); transform:translateY(-4px);}
+  .step .num{font-family:'Space Mono',monospace; font-size:13px; color:var(--violet); letter-spacing:0.1em; margin-bottom:18px; display:block;}
+  .step h3{font-family:'Cinzel',serif; font-size:20px; text-transform:uppercase; margin-bottom:10px; letter-spacing:0.03em;}
+  .step p{color:var(--muted); font-size:14.5px; line-height:1.6;}
+
+  /* ===== QUIZ ===== */
+  .quiz-section{background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .quiz-card{
+    max-width:680px; margin:0 auto; background:var(--void); border:1px solid var(--line); border-radius:24px;
+    padding:40px; position:relative; overflow:hidden;
+  }
+  .quiz-progress{height:4px; background:var(--panel-2); border-radius:2px; overflow:hidden; margin-bottom:28px;}
+  .quiz-progress-bar{height:100%; width:0%; background:linear-gradient(90deg, var(--violet), var(--rose)); transition:width 0.4s ease;}
+  .quiz-eyebrow{font-family:'Space Mono',monospace; font-size:12px; color:var(--violet); letter-spacing:0.2em; text-transform:uppercase; margin-bottom:10px;}
+  .quiz-question{font-family:'Cinzel',serif; font-size:clamp(22px,4vw,32px); text-transform:uppercase; margin-bottom:26px; letter-spacing:0.02em;}
+  .quiz-options{display:grid; gap:12px;}
+  .quiz-option{
+    text-align:left; padding:18px 20px; background:var(--panel); border:1px solid var(--line); border-radius:14px;
+    color:var(--ink); font-family:'Inter',sans-serif; font-size:16px; font-weight:600; cursor:pointer;
+    transition:border-color 0.18s ease, background 0.18s ease, transform 0.12s ease;
+    display:flex; align-items:center; gap:14px;
+  }
+  .quiz-option .opt-icon{font-size:22px;}
+  .quiz-option:hover{border-color:var(--violet); background:var(--panel-2); transform:translateX(4px);}
+
+  .quiz-step{display:block;}
+  .quiz-step.hidden{display:none;}
+  .quiz-result{display:none; text-align:center;}
+  .quiz-result.active{display:block;}
+
+  .result-badge{
+    width:100px; height:100px; border-radius:50%; margin:0 auto 22px;
+    background:conic-gradient(var(--violet), var(--teal), var(--gold), var(--rose), var(--violet));
+    position:relative; animation:pulse 2.4s ease-in-out infinite;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .result-badge::after{content:''; position:absolute; inset:14px; border-radius:50%; background:var(--void); filter:blur(6px); opacity:0.5;}
+  .result-badge .emoji{font-size:34px; position:relative; z-index:2;}
+  @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(157,124,242,0.35);} 50%{box-shadow:0 0 0 18px rgba(157,124,242,0);}}
+
+  .result-eyebrow{font-family:'Space Mono',monospace; font-size:12px; color:var(--muted); letter-spacing:0.2em; text-transform:uppercase; margin-bottom:8px;}
+  .result-title{font-family:'Cinzel',serif; font-size:clamp(28px,5vw,44px); text-transform:uppercase; margin-bottom:16px;
+    background:linear-gradient(135deg, var(--violet), var(--rose), var(--gold)); -webkit-background-clip:text; background-clip:text; color:transparent;}
+  .result-desc{color:var(--muted); font-size:16px; line-height:1.7; max-width:480px; margin:0 auto 28px;}
+  .result-tags{display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-bottom:32px;}
+  .result-tags span{
+    font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase;
+    border:1px solid var(--line); padding:6px 14px; border-radius:999px; color:var(--ink);
+  }
+  .result-cta{margin-bottom:14px;}
+  .restart{
+    background:none; border:none; color:var(--muted); font-size:13px; text-decoration:underline; cursor:pointer;
+    font-family:'Inter',sans-serif;
+  }
+  .restart:hover{color:var(--ink);}
+
+  /* ===== CONTENT LOCKER ===== */
+  .locked-card{
+    margin-top:32px; text-align:left; position:relative; overflow:hidden;
+    border:1px solid var(--line); border-radius:18px; padding:28px;
+    background:var(--panel);
+  }
+  .locked-card h4{
+    font-family:'Cinzel',serif; font-size:18px; text-transform:uppercase; letter-spacing:0.04em;
+    margin-bottom:14px; color:var(--ink);
+  }
+  .locked-content{
+    filter:blur(6px); user-select:none; pointer-events:none;
+    color:var(--muted); font-size:14.5px; line-height:1.8;
+  }
+  .locked-content p{margin-bottom:10px;}
+  .locked-overlay{
+    position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    gap:14px; text-align:center; padding:24px;
+    background:linear-gradient(180deg, rgba(11,10,20,0.35), rgba(11,10,20,0.85));
+  }
+  .lock-icon{
+    width:52px; height:52px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    background:conic-gradient(var(--violet), var(--teal), var(--gold), var(--rose), var(--violet));
+    font-size:22px; box-shadow:0 0 30px rgba(157,124,242,0.4);
+  }
+  .locked-overlay p{font-size:14px; color:var(--muted); max-width:340px; line-height:1.6;}
+  .locked-overlay .btn-primary{padding:15px 28px; font-size:13.5px;}
+
+  /* ===== SOCIAL PROOF TICKER ===== */
+  .ticker-section{padding:80px 0; text-align:center;}
+  .ticker-num{font-family:'Cinzel',serif; font-size:clamp(44px,8vw,90px);
+    background:linear-gradient(135deg, var(--violet), var(--rose), var(--gold)); -webkit-background-clip:text; background-clip:text; color:transparent;}
+  .ticker-label{color:var(--muted); font-size:15px; margin-top:8px; letter-spacing:0.04em;}
+
+  /* ===== FINAL CTA ===== */
+  .final-cta{
+    background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+    padding:90px 0; text-align:center;
+  }
+  .final-cta h2{font-size:clamp(32px,5.5vw,56px); margin-bottom:18px;}
+  .final-cta p{color:var(--muted); font-size:16px; margin-bottom:30px; max-width:540px; margin-left:auto; margin-right:auto;}
+  .countdown{
+    display:inline-flex; gap:8px; align-items:center; font-family:'Space Mono',monospace;
+    font-size:14px; letter-spacing:0.1em; color:var(--violet); border:1px solid var(--line); padding:10px 18px;
+    border-radius:999px; margin-bottom:30px; text-transform:uppercase;
+  }
+
+  /* ===== FOOTER ===== */
+  footer{padding:48px 0 110px; text-align:center; color:var(--muted); font-size:13px; letter-spacing:0.04em;}
+  footer .logo{justify-content:center; margin-bottom:14px; display:flex;}
+  footer a{color:var(--violet);}
+
+  /* ===== STICKY MOBILE BAR ===== */
+  .sticky-bar{
+    display:none; position:fixed; bottom:0; left:0; right:0; z-index:60;
+    background:rgba(17,15,28,0.92); backdrop-filter:blur(10px); border-top:1px solid var(--line);
+    padding:14px 18px; align-items:center; justify-content:space-between; gap:14px;
+  }
+  .sticky-bar .info{font-size:12px; color:var(--muted); letter-spacing:0.05em;}
+  .sticky-bar .info strong{display:block; color:var(--ink); font-size:14px; font-family:'Cinzel',serif; text-transform:uppercase; letter-spacing:0.04em;}
+  .sticky-bar .btn-primary{padding:13px 22px; font-size:13px; white-space:nowrap;}
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 920px){
+    .hero{grid-template-columns:1fr; gap:90px; text-align:center; padding-top:40px;}
+    .hero .eyebrow{justify-content:center;}
+    .hero p{margin-left:auto; margin-right:auto;}
+    .hero-meta{text-align:center;}
+    .steps{grid-template-columns:1fr;}
+    .orb-stage{width:240px; height:240px;}
+    .orb-core{width:120px; height:120px;}
+    .orb-tag{display:none;}
+  }
+  @media (max-width: 640px){
+    .nav-cta{display:none;}
+    .section{padding:70px 0;}
+    .quiz-card{padding:28px 20px;}
+    body{padding-bottom:78px;}
+    .sticky-bar{display:flex;}
+    .marquee-section{margin-top:70px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="logo"><span class="logo-orb"></span>Aura Scan</div>
+    <button class="nav-cta" onclick="document.getElementById('quiz').scrollIntoView({behavior:'smooth'})">Get My Reading</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="wrap hero">
+  <div>
+    <div class="eyebrow">30-Second Aura Reading</div>
+    <h1>What color is <span class="grad">your aura</span> right now?</h1>
+    <p>Four quick questions. One glowing result. Find out which of the four core auras matches your energy today — and what it means for you.</p>
+    <button class="btn-primary" onclick="document.getElementById('quiz').scrollIntoView({behavior:'smooth'})">
+      Start My Reading
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+    </button>
+    <div class="hero-meta">Takes <strong>under 30 seconds</strong> · No sign-up to see your result</div>
+  </div>
+
+  <div class="orb-wrap">
+    <div class="orb-stage">
+      <div class="orb-readout"><span>Reading<span class="blink">...</span></span><span>energy 92%</span></div>
+      <div class="orb-ring r2"></div>
+      <div class="orb-ring r3"></div>
+      <div class="orb-core"></div>
+      <div class="orb-tags">
+        <div class="orb-tag t1">Calm</div>
+        <div class="orb-tag t2">Creative</div>
+        <div class="orb-tag t3">Grounded</div>
+        <div class="orb-tag t4">Intuitive</div>
+      </div>
+      <div class="orb-result">
+        <div class="label">Aura Detected</div>
+        <div class="aura-name">Violet Dreamer</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee">
+    <span>Violet Dreamer</span><span>Teal Healer</span><span>Golden Spark</span><span>Rose Empath</span>
+    <span>Violet Dreamer</span><span>Teal Healer</span><span>Golden Spark</span><span>Rose Empath</span>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="section wrap">
+  <div class="section-head">
+    <div class="eyebrow">The Process</div>
+    <h2>How your reading works</h2>
+    <p>Three steps. No account, no waiting — just a quick look at the energy you're carrying right now.</p>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <span class="num">01 / TUNE IN</span>
+      <h3>Answer 4 quick prompts</h3>
+      <p>Go with your gut. Each answer reflects a piece of your current emotional and energetic state.</p>
+    </div>
+    <div class="step">
+      <span class="num">02 / READ</span>
+      <h3>Watch your aura form</h3>
+      <p>Your answers blend into a single dominant aura color — calm, creative, grounded, or intuitive energy.</p>
+    </div>
+    <div class="step">
+      <span class="num">03 / REVEAL</span>
+      <h3>Get your aura + what it means</h3>
+      <p>See your result instantly, plus what it suggests about your week — and where to go deeper.</p>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section class="quiz-section section" id="quiz">
+  <div class="wrap">
+    <div class="section-head" style="margin:0 auto 40px; text-align:center;">
+      <div class="eyebrow" style="justify-content:center;">Aura Scan</div>
+      <h2>Tap through to your reading</h2>
+    </div>
+
+    <div class="quiz-card">
+      <div class="quiz-progress"><div class="quiz-progress-bar" id="progressBar"></div></div>
+
+      <!-- Question 1 -->
+      <div class="quiz-step" data-step="0">
+        <div class="quiz-eyebrow">Question 1 of 4</div>
+        <div class="quiz-question">Right now, you feel most...</div>
+        <div class="quiz-options">
+          <button class="quiz-option" data-arch="violet"><span class="opt-icon">🌙</span>Reflective — in your own head a lot</button>
+          <button class="quiz-option" data-arch="teal"><span class="opt-icon">🌊</span>Calm — steady, at peace</button>
+          <button class="quiz-option" data-arch="gold"><span class="opt-icon">⚡</span>Energized — ready to move</button>
+          <button class="quiz-option" data-arch="rose"><span class="opt-icon">💗</span>Tender — emotionally open</button>
+        </div>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="quiz-step hidden" data-step="1">
+        <div class="quiz-eyebrow">Question 2 of 4</div>
+        <div class="quiz-question">Pick a place you'd rather be</div>
+        <div class="quiz-options">
+          <button class="quiz-option" data-arch="violet"><span class="opt-icon">🌌</span>Somewhere quiet, staring at the sky</button>
+          <button class="quiz-option" data-arch="teal"><span class="opt-icon">🌿</span>A garden or by the water</button>
+          <button class="quiz-option" data-arch="gold"><span class="opt-icon">🏙️</span>Out in the city, things happening</button>
+          <button class="quiz-option" data-arch="rose"><span class="opt-icon">🛋️</span>Cozy, with someone you trust</button>
+        </div>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="quiz-step hidden" data-step="2">
+        <div class="quiz-eyebrow">Question 3 of 4</div>
+        <div class="quiz-question">What drains your energy most?</div>
+        <div class="quiz-options">
+          <button class="quiz-option" data-arch="violet"><span class="opt-icon">🔊</span>Noise and overstimulation</button>
+          <button class="quiz-option" data-arch="teal"><span class="opt-icon">⏳</span>Rushing or feeling behind</button>
+          <button class="quiz-option" data-arch="gold"><span class="opt-icon">🐌</span>Sitting still too long</button>
+          <button class="quiz-option" data-arch="rose"><span class="opt-icon">🚫</span>Conflict or tension with others</button>
+        </div>
+      </div>
+
+      <!-- Question 4 -->
+      <div class="quiz-step hidden" data-step="3">
+        <div class="quiz-eyebrow">Question 4 of 4</div>
+        <div class="quiz-question">Pick a word that fits today</div>
+        <div class="quiz-options">
+          <button class="quiz-option" data-arch="violet"><span class="opt-icon">🔮</span>Dreamy</button>
+          <button class="quiz-option" data-arch="teal"><span class="opt-icon">🍃</span>Grounded</button>
+          <button class="quiz-option" data-arch="gold"><span class="opt-icon">✨</span>Bold</button>
+          <button class="quiz-option" data-arch="rose"><span class="opt-icon">💞</span>Sensitive</button>
+        </div>
+      </div>
+
+      <!-- Result -->
+      <div class="quiz-result" id="quizResult">
+        <div class="result-badge"><span class="emoji" id="resultEmoji">🔮</span></div>
+        <div class="result-eyebrow">Your Aura</div>
+        <div class="result-title" id="resultTitle">Violet Dreamer</div>
+        <p class="result-desc" id="resultDesc"></p>
+        <div class="result-tags" id="resultTags"></div>
+        <div class="locked-card">
+          <h4>Your Full Aura Reading</h4>
+          <div class="locked-content">
+            <p>Your dominant aura color reflects more than your mood today — it points to a pattern in how you handle stress, connection, and decision-making over the next several days.</p>
+            <p>Readers with your aura type tend to experience a noticeable shift in energy around the middle of the week, along with a specific area of life where extra focus pays off right now.</p>
+            <p>Your full reading breaks down what this aura means for your relationships, your energy levels, and the one thing worth paying attention to over the next 7 days.</p>
+          </div>
+          <div class="locked-overlay">
+            <div class="lock-icon">🔒</div>
+            <p>Complete one quick task below to unlock your full personalized reading.</p>
+            <!-- ADBLUEMEDIA: button that triggers the content locker -->
+            <button class="btn-primary" onclick="unlockReading(this)">
+              Unlock My Full Reading
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </div>
+        <button class="restart" onclick="restartQuiz()">Read again</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF -->
+<section class="ticker-section wrap">
+  <div class="ticker-num" id="tickerNum">38,210</div>
+  <div class="ticker-label">aura readings completed this week</div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta" id="offer">
+  <div class="wrap">
+    <h2>Your aura is just the<br>start of the story.</h2>
+    <p>Get your full reading — including what your aura means for your relationships, energy, and the week ahead.</p>
+    <div class="countdown">Full reading bonus unlocked for: <span id="countdown">10:00</span></div>
+    <div>
+      <a href="javascript:void(0)" class="btn-primary" id="finalCtaBtn" onclick="if (typeof _VX === 'function') { _VX(); }">
+        Unlock My Full Reading
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="logo"><span class="logo-orb"></span>Aura Scan</div>
+  <div>Aura readings are for entertainment and reflection purposes. Results are illustrative.</div>
+  <div style="margin-top:8px;"><a href="#">Privacy Policy</a> · <a href="#">Terms</a></div>
+</footer>
+
+<!-- STICKY MOBILE BAR -->
+<div class="sticky-bar">
+  <div class="info"><strong id="stickyAura">Find your aura</strong>Bonus reading: <span id="stickyCountdown">10:00</span></div>
+  <a href="#quiz" class="btn-primary">Start Scan</a>
+</div>
+
+<script>
+  // ---- Quiz logic ----
+  const scores = { violet:0, teal:0, gold:0, rose:0 };
+  let currentStep = 0;
+  const totalSteps = 4;
+  const progressBar = document.getElementById('progressBar');
+
+  const auraData = {
+    violet: {
+      emoji: '🔮',
+      title: 'Violet Dreamer',
+      desc: "Your energy runs deep and inward. You process the world through imagination and intuition — and you need quiet space to recharge.",
+      tags: ['Intuitive', 'Reflective', 'Imaginative']
+    },
+    teal: {
+      emoji: '🌿',
+      title: 'Teal Healer',
+      desc: "Your energy is steady and calming — people feel safe around you. You're the one who brings balance back into a room.",
+      tags: ['Grounded', 'Balanced', 'Calming']
+    },
+    gold: {
+      emoji: '✨',
+      title: 'Golden Spark',
+      desc: "Your energy is bright and active. You're driven by momentum — when you're moving toward something, everything else falls into place.",
+      tags: ['Energetic', 'Bold', 'Driven']
+    },
+    rose: {
+      emoji: '💗',
+      title: 'Rose Empath',
+      desc: "Your energy is warm and deeply connected to others. You feel things fully — and that sensitivity is where your strength comes from.",
+      tags: ['Empathic', 'Warm', 'Sensitive']
+    }
+  };
+
+  document.querySelectorAll('.quiz-option').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const arch = btn.dataset.arch;
+      scores[arch]++;
+
+      const currentEl = document.querySelector(`.quiz-step[data-step="${currentStep}"]`);
+      currentEl.classList.add('hidden');
+      currentStep++;
+
+      progressBar.style.width = `${(currentStep / totalSteps) * 100}%`;
+
+      if (currentStep < totalSteps) {
+        document.querySelector(`.quiz-step[data-step="${currentStep}"]`).classList.remove('hidden');
+      } else {
+        showResult();
+      }
+    });
+  });
+
+  function showResult(){
+    let winner = 'violet';
+    let max = -1;
+    for (const key in scores){
+      if (scores[key] > max){ max = scores[key]; winner = key; }
+    }
+    const data = auraData[winner];
+    document.getElementById('resultEmoji').textContent = data.emoji;
+    document.getElementById('resultTitle').textContent = data.title;
+    document.getElementById('resultDesc').textContent = data.desc;
+    document.getElementById('stickyAura').textContent = data.title;
+
+    const tagsEl = document.getElementById('resultTags');
+    tagsEl.innerHTML = '';
+    data.tags.forEach(t => {
+      const span = document.createElement('span');
+      span.textContent = t;
+      tagsEl.appendChild(span);
+    });
+
+    document.getElementById('quizResult').classList.add('active');
+  }
+
+  function restartQuiz(){
+    for (const key in scores) scores[key] = 0;
+    currentStep = 0;
+    progressBar.style.width = '0%';
+    document.getElementById('quizResult').classList.remove('active');
+    document.querySelectorAll('.quiz-step').forEach((el,i) => {
+      el.classList.toggle('hidden', i !== 0);
+    });
+    document.getElementById('quiz').scrollIntoView({behavior:'smooth'});
+  }
+
+  /* =====================================================================
+     ADBLUEMEDIA CONTENT LOCKER
+     -----------------------------------------------------------------
+     The locker script in <head> defines a global _VX() function.
+     Calling _VX() opens the locker overlay on top of this page —
+     once the user completes an offer, the locker closes itself
+     and the locked content below becomes visible/relevant.
+     ===================================================================== */
+  function unlockReading(btn){
+    btn.textContent = "Opening...";
+    btn.style.pointerEvents = "none";
+
+    let attempts = 0;
+    const tryOpen = () => {
+      attempts++;
+      if (typeof _VX === 'function') {
+        _VX();
+        btn.textContent = "Unlock My Full Reading";
+        btn.style.pointerEvents = "auto";
+      } else if (attempts < 10) {
+        // Locker script may still be loading — retry briefly.
+        setTimeout(tryOpen, 300);
+      } else {
+        console.warn('AdBlueMedia locker script (_VX) not found after waiting. Likely causes: ad blocker active, domain not registered with this locker ID, or testing via file:// instead of a real URL.');
+        btn.textContent = "Unlock My Full Reading";
+        btn.style.pointerEvents = "auto";
+      }
+    };
+    tryOpen();
+  }
+
+  // ---- Ticker increment (illustrative engagement counter) ----
+  const tickerEl = document.getElementById('tickerNum');
+  let tickerVal = 38210;
+  setInterval(() => {
+    tickerVal += Math.floor(Math.random()*4)+1;
+    tickerEl.textContent = tickerVal.toLocaleString();
+  }, 3500);
+
+  // ---- Countdown timer ----
+  function startCountdown(elId){
+    let seconds = 600;
+    const el = document.getElementById(elId);
+    setInterval(() => {
+      if (seconds <= 0) return;
+      seconds--;
+      const m = Math.floor(seconds/60).toString().padStart(2,'0');
+      const s = (seconds%60).toString().padStart(2,'0');
+      el.textContent = `${m}:${s}`;
+    }, 1000);
+  }
+  startCountdown('countdown');
+  startCountdown('stickyCountdown');
+</script>
+
+
+</body>
+</html>
